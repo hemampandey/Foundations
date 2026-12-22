@@ -763,18 +763,6 @@ export default function Sidebar({ mobileOpen = false, onClose }: SidebarProps) {
               </Link>
             )
           )}
-
-          {/* Serif brand label */}
-          {!collapsed && (
-            <div className="flex justify-center border-t border-border/60 pt-3 mt-1">
-              <Image
-                src="/ally-blue-logo.svg"
-                alt="Ally Logo"
-                width={50}
-                height={24}
-                className="shrink-0" />
-            </div>
-          )}
         </div>
       </aside>
 

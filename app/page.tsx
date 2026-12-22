@@ -89,14 +89,6 @@ export default function Home() {
       <header className="sticky top-0 z-50 w-full py-4 border-border/40 bg-ally backdrop-blur-md">
         <div className="w-full px-6 md:px-12 h-16 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-3">
-            <Image
-              src="/ally-white-logo.svg"
-              alt="Ally Logo"
-              width={60}
-              height={28}
-              className="shrink-0"
-            />
-            <div className="w-[1px] h-5 bg-border/85 shrink-0" />
             <div className="flex items-center gap-2">
               <span className="font-sans font-semibold text-xl text-secondary tracking-tight">Foundations</span>
             </div>
@@ -693,14 +685,6 @@ export default function Home() {
         <div className="w-full grid grid-cols-2 md:grid-cols-3 gap-8 text-left text-xs font-semibold text-muted-foreground">
           <div className="space-y-3.5 col-span-2 md:col-span-1">
             <Link href="/" className="flex items-center gap-3">
-              <Image
-                src="/ally-white-logo.svg"
-                alt="Ally Logo"
-                width={50}
-                height={24}
-                className="shrink-0"
-              />
-              <div className="w-[1px] h-4 bg-border/80 shrink-0" />
               <div className="flex items-center gap-1.5">
                 <span className="font-display font-bold text-lg tracking-tight text-secondary">
                   Foundations
